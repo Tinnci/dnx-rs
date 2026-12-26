@@ -1,6 +1,6 @@
 # DnX-rs
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-stable-brightgreen.svg)](https://www.rust-lang.org)
 
 **DnX-rs** 是一个使用 Rust 编写的高性能协议工具，旨在替代过时的 Intel [xFSTK](https://github.com/xfstk/xfstk) 工具链。它通过纯 Rust 实现的 USB DnX 协议，为 Intel Medfield/Merrifield/Moorefield 平台（如 ASUS ZenFone 系列）提供可靠的底层固件刷写与恢复功能。
